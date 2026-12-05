@@ -1,4 +1,12 @@
 {
   "VID-DEMO1": { "estado": "activo", "vence": "", "mensaje": "" },
-  "VID-DEMO2": { "estado": "baja", "vence": "", "mensaje": "Tu licencia fue dada de baja. Comunicate con tu proveedor." }
+  "VID-DEMO2": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO3": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO4": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO5": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO6": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO7": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO8": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO9": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO10": { "estado": "activo", "vence": "", "mensaje": "" }
 }
