@@ -1,0 +1,4 @@
+{
+  "VID-DEMO1": { "estado": "activo", "vence": "", "mensaje": "" },
+  "VID-DEMO2": { "estado": "baja", "vence": "", "mensaje": "Tu licencia fue dada de baja. Comunicate con tu proveedor." }
+}
